@@ -25,24 +25,20 @@ const __dirname = dirname(__filename);
 // Token usage log file path
 const TOKEN_LOG_FILE = join(__dirname, 'token-usage.jsonl');
 
-// Claude Sonnet 4.5 pricing (as of 2024)
+// Prices in $ for each 1M tokens.
 const PRICING = {
-  'claude-sonnet-4-5': {
-    input: 3.00,   // $ per 1M input tokens
-    output: 15.00  // $ per 1M output tokens
+  'claude-sonnet-5-5': {
+    input: 2.00,
+    output: 10.00
   },
-  // Add other models as needed
-  'claude-opus-4-5': {
-    input: 15.00,
-    output: 75.00
-  },
-  'claude-haiku-3-5': {
-    input: 0.80,
-    output: 4.00
+  // The server-side fallback model. A session that fell back costs the same rate.
+  'claude-sonnet-5': {
+    input: 2.00,
+    output: 10.00
   }
 };
 
-const DEFAULT_MODEL = 'claude-sonnet-4-5';
+const DEFAULT_MODEL = 'claude-sonnet-5-5';
 
 /**
  * Calculate cost in dollars from token counts

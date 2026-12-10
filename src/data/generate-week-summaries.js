@@ -28,7 +28,7 @@ const __dirname = dirname(__filename);
 // Configuration
 const LEAGUE_ID = process.env.SLEEPER_LEAGUE_ID;
 const ANTHROPIC_API_KEY = process.env.ANTHROPIC_API_KEY;
-const CLAUDE_MODEL = 'claude-sonnet-4-5';
+const CLAUDE_MODEL = 'claude-sonnet-5-5';
 
 if (!LEAGUE_ID) {
   console.error('❌ Error: SLEEPER_LEAGUE_ID environment variable not set');
@@ -526,10 +526,15 @@ ${selected.map((instruction, i) => `${i + 1}. ${instruction}`).join('\n')}`;
 
   console.log(`🤖 Generating summary for Week ${week} as ${persona.name}...`);
 
-  const message = await anthropic.messages.create({
+  // The beta endpoint carries the server-side fallback: after a "cyber" or
+  // "frontier_llm" decline, the API runs the request again on the fallback model.
+  const message = await anthropic.beta.messages.create({
     model: CLAUDE_MODEL,
-    max_tokens: 2000,
-    top_p: 0.80,
+    // The limit covers the thinking and the reply. The prompt sets the reply length.
+    max_tokens: 8000,
+    output_config: { effort: 'low' },
+    betas: ['server-side-fallback-2026-07-01'],
+    fallbacks: 'default',
     system: systemMessage,
     messages: [{
       role: 'user',
@@ -540,7 +545,17 @@ ${selected.map((instruction, i) => `${i + 1}. ${instruction}`).join('\n')}`;
   // Log token usage for cost monitoring
   tokenLogger.log('generate-summary', message.usage, { week, persona: persona.name });
 
-  return message.content[0].text;
+  // A safety classifier can decline a request: HTTP 200 with stop_reason "refusal".
+  if (message.stop_reason === 'refusal') {
+    throw new Error(`Claude declined the request (${message.stop_details?.category ?? 'no category'})`);
+  }
+  // Thinking is on by default, so the first content block is not always text.
+  const text = message.content.filter(block => block.type === 'text').map(block => block.text).join('');
+  if (!text) {
+    throw new Error(`Claude returned no text (stop_reason: ${message.stop_reason})`);
+  }
+
+  return text;
 }
 
 /**
