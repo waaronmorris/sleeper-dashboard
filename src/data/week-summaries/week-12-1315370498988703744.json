@@ -1,0 +1,46 @@
+{
+  "week": 12,
+  "season": "2026",
+  "leagueId": "1315370498988703744",
+  "persona": "Dan Patrick",
+  "summary": "Week 12 is in the books, and I'd like to open with a simple observation: Jahmyr Gibbs scored 45.7 points for Shogunation, and Colston Loveland scored negative one. Same roster, same week, same universe. That's not a lineup, that's a Dickens novel. Shogunation still cruised past mastab24, 154.44 to 91.14, because when your running back goes en fuego, you can afford a tight end who apparently lost yardage while standing on the sideline. You can't stop Gibbs, you can only hope to contain him, and mastab24 hoped real hard. D'Andre Swift's 25.7 was lovely. It was also the fantasy equivalent of bringing a really nice umbrella to a hurricane.\n\nNow, the lineup department, where our data feed handed me \"[object Object]\" for every player name and \"undefined\" for every point total. I'd call that the most honest scouting report of the week. Shogunation left 10.1 and 9.3 points on the bench, Tishathefish left 7.9, powerperson 8.9, and mjgrana left 21.5 points sitting there like a free sample tray at Costco. Twenty-one and a half. Ja'Marr Chase gave him 2.0 while DeVonta Smith went off for 37.5, and mjgrana still lost by 24.24. That's the \"Buffalo Bills leaving the field with time left\" of fantasy decisions: technically he was in the game, spiritually he was already in the parking lot.\n\nElsewhere, the blowouts were plentiful and the dignity was not. cosmohouck dropped 164.92 on PrinceofPizza behind Chuba Hubbard's 42.0 and Jonathan Taylor's 31.4, and still won by 77.56 despite Breece Hall giving him 2.3. That's winning with the parking brake on. Tishathefish buried Langland by 90.78, the week's biggest blowout, as Rhamondre Stevenson posted 40.0 and Bucky Irving added 28.7. Langland's Keon Coleman posted 0.0, which is the most efficient thing he's done all year. Meanwhile drobs scored 52.52, the league low, and Bo Nix chipped in 1.5 points. I've seen better production from a fantasy draft-day cheat sheet used as a coaster.\n\nThe one actual game was powerperson over briankibler, 79.84 to 70.92, a nail-biter in the way that two people fighting over the last parking spot at a DMV is a nail-biter. Blake Corum's 27.5 and Cam Ward's 24.4 were enough, which tells you everything about a matchup between the #11 and #12 power-ranked teams. Jake Ferguson and Rashid Shaheed each put up 0.0 and powerperson still survived. It's the fantasy version of two guys in a Zamboni race, and somebody had to win.\n\nSo where does that leave us? Shogunation is trending up with a 171.1 recent average, cosmohouck keeps humming along, and Tishathefish is quietly climbing at 141.6. PrinceofPizza is on a three-week cold streak, which is a polite way of saying the pizza's gone cold and nobody's reheating it. Iwmrichfulton got 105.58 out of C.J. Stroud's 24.5 and Rome Odunze's 23.7 and gets a win, because the league is generous like that. Remember: it's not about how you start, it's about how you finish. Unless you're drobs, in which case it's about how you start, how you finish, and everything in between.",
+  "generatedAt": "2026-12-16T10:02:14.843Z",
+  "matchupScores": [
+    {
+      "team1": "drobs",
+      "team1Score": 52.52,
+      "team2": "iwmrichfulton",
+      "team2Score": 105.58
+    },
+    {
+      "team1": "Langland",
+      "team1Score": 71.94,
+      "team2": "Tishathefish",
+      "team2Score": 162.72
+    },
+    {
+      "team1": "mjgrana",
+      "team1Score": 124.08,
+      "team2": "TophTT",
+      "team2Score": 148.32
+    },
+    {
+      "team1": "powerperson",
+      "team1Score": 79.84,
+      "team2": "briankibler",
+      "team2Score": 70.92
+    },
+    {
+      "team1": "PrinceofPizza",
+      "team1Score": 87.36,
+      "team2": "cosmohouck",
+      "team2Score": 164.92
+    },
+    {
+      "team1": "Shogunation",
+      "team1Score": 154.44,
+      "team2": "mastab24",
+      "team2Score": 91.14
+    }
+  ]
+}

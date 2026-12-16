@@ -1,0 +1,34 @@
+{
+  "week": 14,
+  "season": "2026",
+  "leagueId": "1315370498988703744",
+  "persona": "Dan Patrick",
+  "summary": "Week 14 is in the books, and if you're looking for drama, you came to the wrong league. Four games, zero close ones, and the closest margin was 21.18 points. That's not a matchup, that's a hostage situation. TophTT dismantled mjgrana 126.38 to 84.12, and Jordan Love went off for 29.3 while Tony Pollard added 22.3. TophTT is now on a 3-week hot streak, averaging 135.3 over that stretch. He's en fuego! You can't stop him, you can only hope to contain him... and mjgrana, ranked #3 in the power rankings, couldn't do either. DeVonta Smith put up a 0.0, which is the most efficient use of a roster spot since the Washington Generals started taking the floor. TophTT also got a goose egg from Ollie Gordon II and still won by 42. That's winning with one hand tied behind your back, and the other hand holding a sandwich.\n\nTishathefish beat PrinceofPizza 137.68 to 114.3, and Jaxon Smith-Njigba did the heavy lifting with 38.6 points, the top score in the entire league. Jared Goff chipped in 25.8. Meanwhile Matthew Stafford gave them 5.0 points, which is the kind of production you usually get from a quarterback who's wearing a headset. Doesn't matter. When your wide receiver scores like a small village, you can afford a little dead weight. PrinceofPizza got 28.2 from Bryce Young, a sentence I never expected to type with a straight face, and 24.1 from Chris Olave. Then he started Tommy DeVito for 2.8 points. Tommy DeVito, folks. Somewhere, an Italian grandmother is disappointed in everyone involved.\n\nOver in the basement, Langland beat powerperson 94.34 to 71.14 behind Josh Allen's 35.1, because sometimes the answer is just \"have Josh Allen.\" AJ Barner and Keon Coleman combined for 3.5 points, and Langland still won. That's like showing up to a potluck with a bag of ice and getting a thank-you card. iwmrichfulton edged briankibler 87.48 to 66.3, which is the closest game of the week, and I use \"closest\" the way a weatherman says \"partly sunny\" during a hurricane. Jacoby Brissett scored 21.5, and briankibler got 0.0 from Malachi Fields. Brian is now trending down at 56.4 recently. At this point the trend line isn't a line, it's a ski slope.\n\nNow, the Worst Lineup Decisions section, which arrived this week in what I can only describe as a witness protection program. Every player name came through as \"[object Object]\" with \"undefined points.\" Honestly, that's the most accurate review of drobs, Shogunation, and mastab24's lineups I could give. Between them, they left 13.2, 11.4, 10.7, 13.6, and 16.6 points on the bench. Mastab24 appears twice, which takes real commitment. Leaving 16.6 on the bench is the fantasy equivalent of paying for a gym membership and using it as a mailing address.\n\nThe big moment of the week was mjgrana, a #3 power-ranked team, getting run over by a #6 team. It was the fantasy version of the 1980 Miracle on Ice, except nobody believed in miracles and the favorite just forgot to show up. Average score this week was 97.72, which tells you most of you were playing for pride, and the pride was not available. As they say in sports, it's not about the points you score, it's about the points you leave on the bench. Actually, nobody says that. But three of you should start.",
+  "generatedAt": "2026-12-16T10:02:40.218Z",
+  "matchupScores": [
+    {
+      "team1": "iwmrichfulton",
+      "team1Score": 87.48,
+      "team2": "briankibler",
+      "team2Score": 66.3
+    },
+    {
+      "team1": "Langland",
+      "team1Score": 94.34,
+      "team2": "powerperson",
+      "team2Score": 71.14
+    },
+    {
+      "team1": "mjgrana",
+      "team1Score": 84.12,
+      "team2": "TophTT",
+      "team2Score": 126.38
+    },
+    {
+      "team1": "PrinceofPizza",
+      "team1Score": 114.3,
+      "team2": "Tishathefish",
+      "team2Score": 137.68
+    }
+  ]
+}

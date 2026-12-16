@@ -1,0 +1,46 @@
+{
+  "week": 13,
+  "season": "2026",
+  "leagueId": "1315370498988703744",
+  "persona": "Scott Van Pelt",
+  "summary": "Let's start with the Bad Beat of the week, because it's right there in the first matchup. mastab24 beat drobs 95.38 to 93.48, a margin of 1.90 points. drobs got 25.5 from Zach Charbonnet and 15.9 from KC Concepcion Jr., then rolled out Brian Thomas Jr. for a perfect, beautiful, artisanal zero. Chris Godwin Jr. added 3.4 for flavor. You lose by less than two points with a zero in the lineup and you don't sleep, you just stare at the ceiling fan. And mastab24 won it while Rachaad White put up a goose egg and D'Andre Swift gave them 3.5. Pat Bryant dropped 27.5 and Drake London added 18.8, so that's what carried the day. A win's a win, but that one felt like two guys fighting over the last parking spot at a Costco.\n\nNow the other end of the spectrum, where cosmohouck put up 153.38 and beat Shogunation by 51.90. Justin Jefferson went for 34.4, the top score in the entire league, and Brock Purdy chipped in 29.3. Purdy! I need a minute. And cosmohouck still had Malik Nabers at 3.7 and Trevor Lawrence at 10.6 hanging around. That's a two-week hot streak for a team that's #1 in the power rankings, so nobody's shocked. Shogunation got 21.2 from Caleb Williams and 21.0 from Jahmyr Gibbs, and in most weeks that's a perfectly respectable 101. This week it's bringing a nice bottle of wine to a gunfight. Nico Collins (3.0) and Stefon Diggs (4.5) did not help.\n\nThen there's the \"how did we get here\" portion of the program. PrinceofPizza scored 53.2, with Zay Flowers and Tee Higgins combining for 0.0 points. That's a four-week cold streak, and the season average of 108.3 is now a distant memory, like a vacation photo. powerperson took advantage with Cam Ward at 26.1, and thanks to Khalil Shakir's 17.5, they won by 26.60. Meanwhile, Tishathefish started Michael Penix Jr. for a zero and left 10.2 and 16.8 points on the bench in two separate decisions. That's 27 points total, and they lost by 40.80 to TophTT. Do the math and you'll feel the pain. TophTT got 27.7 from Carnell Tate and 23.8 from Jordan Love, so it wasn't even close. Also, drobs left 16.1 on the bench, cosmohouck left 16.2, and powerperson left 8.2. Everybody out here setting their lineup like they're blindfolded at a piñata party.\n\nAnd briankibler. Oh, briankibler. 32.12 points. That's not a fantasy score, that's a bowling score at a kid's birthday party. J.J. McCarthy's 14.0 was the high point, Tank Dell added 4.5, and Oronde Gadsden and Demond Claiborne both laid eggs. Langland won by 41.86 with just 73.98, which tells you everything about the neighborhood we're in. Josh Allen's 21.7 and AJ Barner's 16.1 got it done, even with Sean Tucker and Keon Coleman putting up zeros. Also, mjgrana beat iwmrichfulton by 27.40 despite Kyren Williams scoring 2.0, because Ja'Marr Chase (23.2) and Christian McCaffrey (22.3) said \"we got it.\"\n\nHero of the week is Justin Jefferson, 34.4 points and the top score in the league, the kind of game that makes you feel like a genius for owning him. Villain is Brian Thomas Jr., who gave drobs a zero and cost them a game by 1.90 points. That's the kind of thing you replay in the shower for three weeks. Fantasy football is a game where you can do almost everything right and still lose to a guy who started a kicker on a bye, and that's why we love it. Get some sleep, everybody. Bench your zeros. We'll see you next week.",
+  "generatedAt": "2026-12-16T10:02:27.975Z",
+  "matchupScores": [
+    {
+      "team1": "drobs",
+      "team1Score": 93.48,
+      "team2": "mastab24",
+      "team2Score": 95.38
+    },
+    {
+      "team1": "Langland",
+      "team1Score": 73.98,
+      "team2": "briankibler",
+      "team2Score": 32.12
+    },
+    {
+      "team1": "mjgrana",
+      "team1Score": 106.52,
+      "team2": "iwmrichfulton",
+      "team2Score": 79.12
+    },
+    {
+      "team1": "PrinceofPizza",
+      "team1Score": 53.2,
+      "team2": "powerperson",
+      "team2Score": 79.8
+    },
+    {
+      "team1": "Shogunation",
+      "team1Score": 101.48,
+      "team2": "cosmohouck",
+      "team2Score": 153.38
+    },
+    {
+      "team1": "TophTT",
+      "team1Score": 131.22,
+      "team2": "Tishathefish",
+      "team2Score": 90.42
+    }
+  ]
+}
