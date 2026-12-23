@@ -1,0 +1,46 @@
+{
+  "week": 15,
+  "season": "2026",
+  "leagueId": "1315370498988703744",
+  "persona": "Lee Corso",
+  "summary": "OH BOY, ladies and gentlemen, Week 15 is in the books, and what a Sunday it was! Let's start at the top, because cosmohouck, the \"Cosmic Wrecking Ball,\" dropped 151.98 on poor TophTT, who managed just 99.38. Tetairoa McMillan went nuclear with 31.6 points, and Chuba Hubbard added 24.5 for good measure. TophTT got a monster 27.3 from Jordan Love and 16.8 from Tony Pollard, but then started Kedon Slovis, who gave them 2.7 points. Uh oh! Not so fast, my friend, if you think a 52-point loss was all the fault of Carnell Tate's 3.6! That's the #1 power-ranked team doing what #1 teams do!\n\nNow to the biggest blowout of the day: Shogunation 143.28, Tishathefish 87.28, a 56-point demolition! Caleb Williams threw for 32.0 and Jahmyr Gibbs piled on 28.7. And get this: CeeDee Lamb scored 3.1 and Nico Collins 6.2, and Shogunation STILL won by 56! That's what depth looks like! Tishathefish, meanwhile, is trending down, and Amon-Ra St. Brown's 4.9 and Jalen Coker's 3.3 did not help. From here on I'm calling you \"The Fish Out of Water,\" my friend. Flopping on the dock!\n\nHere's your rivalry storyline, folks! PrinceofPizza versus mjgrana, a battle of #4 against #3 in the power rankings, and it was a thriller until the end. Bryce Young (yes, BRYCE YOUNG!) went off for 30.5 and Ashton Jeanty added 20.5, but Christian McCaffrey's 24.7 and Ja'Marr Chase's 22.6 carried mjgrana home, 144.16 to 126.6. PrinceofPizza has a 2-week hot streak, and mjgrana is volatile as a soufflé in an earthquake. These two are going to meet in the playoffs, mark my words, and it will be WAR! Meanwhile, Langland edged mastab24 111.6 to 103.1 behind Josh Allen's league-best 32.5. Drake London's goose egg (0.0) put mastab24 in the hole, and 15.6 points were left on the bench. OUCH!\n\nAnd then there's the basement, where the lineup crimes pile up! drobs (55.6) lost to iwmrichfulton (64.54) in a game that looked like a chess match played with oven mitts. Chris Godwin Jr. and David Montgomery both laid 0.0 eggs, and drobs left 11.5 on the bench. Congratulations, drobs, you're \"The Human Zero\"! iwmrichfulton left 12.8 on the bench and still won! Over in the cellar, briankibler left a staggering 15.9 points on the bench, the worst of the week, and Roman Wilson scored 0.0, so powerperson cruised, 101.36 to 56.9. Khalil Shakir's 22.5 and Blake Corum's 22.4 did the work. Check your lineups, people! Next week, the playoffs loom, and I predict cosmohouck rolls right through. Not so fast, my friend, if you think anybody else is safe!",
+  "generatedAt": "2026-12-23T10:02:05.022Z",
+  "matchupScores": [
+    {
+      "team1": "drobs",
+      "team1Score": 55.6,
+      "team2": "iwmrichfulton",
+      "team2Score": 64.54
+    },
+    {
+      "team1": "mastab24",
+      "team1Score": 103.1,
+      "team2": "Langland",
+      "team2Score": 111.6
+    },
+    {
+      "team1": "powerperson",
+      "team1Score": 101.36,
+      "team2": "briankibler",
+      "team2Score": 56.9
+    },
+    {
+      "team1": "PrinceofPizza",
+      "team1Score": 126.6,
+      "team2": "mjgrana",
+      "team2Score": 144.16
+    },
+    {
+      "team1": "Shogunation",
+      "team1Score": 143.28,
+      "team2": "Tishathefish",
+      "team2Score": 87.28
+    },
+    {
+      "team1": "TophTT",
+      "team1Score": 99.38,
+      "team2": "cosmohouck",
+      "team2Score": 151.98
+    }
+  ]
+}
