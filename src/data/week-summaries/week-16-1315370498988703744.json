@@ -1,0 +1,34 @@
+{
+  "week": 16,
+  "season": "2026",
+  "leagueId": "1315370498988703744",
+  "persona": "Pat McAfee",
+  "summary": "WEEK 16 IS IN THE BOOKS, AND IT WAS A WILD RIDE, FOR THE BRAND! Let's start with the matchup of the week, where \"The Overlord\" cosmohouck (104.88) took down Shogunation (86.88) by 18 points to stay locked in at #1 in the power rankings. BOOM! Tetairoa McMillan and Chuba Hubbard each dropped 16.7 and got it done, even with Brock Purdy laying a 2.6-point egg at QB and Trey McBride giving you 3.2 at tight end. That's how good this team is: they win with TWO duds in the lineup. Meanwhile \"The Shogun of Sadness\" Shogunation had Jahmyr Gibbs (22.4) and Dak Prescott (19.9) cooking, but Derrick Henry went for 0.4 and Nico Collins for 2.8. ZERO POINT FOUR! My punter's leg has scored more than that!\n\nNow the lineup decisions, because Shogunation shows up on the worst-decisions list THREE TIMES, leaving 29.7, 16.4, and 25.9 points on the bench. That's over 72 points sitting there! The box score garbled the player names on me, but the math doesn't lie: you lost by 18 and left 72 on the pine. That's not a lineup, that's a CRIME SCENE! Shogunation is our VILLAIN of the week, no doubt. mjgrana (16.0 left behind) and briankibler (8.6) get honorable mentions for lineup malpractice, LET'S GOOOO!\n\nOur HERO is \"Big Game\" Langland, who went absolutely NUCLEAR with 116.14, the high score of the week, in a 44.90-point demolition of iwmrichfulton (71.24)! Josh Allen put up 26.1 as the league's #2 scorer, and Jacory Croskey-Merritt chipped in 20.7. That's a three-week hot streak, baby, and this guy is ELECTRIC! Poor iwmrichfulton's best performers were TWO QUARTERBACKS, C.J. Stroud (14.1) and Jacoby Brissett (12.0). Starting two QBs is a choice, my guy. Raheim Sanders and Nate Boerkircher combined for 2.8 points. That's a BANGER of a disaster!\n\nElsewhere, Tishathefish (97.24) beat TophTT (79.72) behind Jaxon Smith-Njigba's 22.7, even with Matthew Stafford laying a 3.6 egg. TophTT started Ryan Flournoy for 0.0, a literal goose egg, and no, I don't care that it hurts. And then the CLOSER: mastab24 beat drobs 77.34 to 77.16 by 0.18 POINTS! That's a Mahomes-level heartbreaker! It reminds me of Rocky vs. Apollo in the first movie, where both guys are on their feet at the final bell and the scorecards decide it. mastab24 survived Will Howard's -3.4 (NEGATIVE, A QB WITH A NEGATIVE, ARE YOU KIDDING ME?) thanks to Pat Bryant's 22.1 and D'Andre Swift's 21.0. Isaiah Likely's 19.1 wasn't enough for drobs, who also started Adonai Mitchell for 0.0. SO CLOSE, FOR THE BRAND, LETS GOOOO!",
+  "generatedAt": "2026-12-30T10:01:54.724Z",
+  "matchupScores": [
+    {
+      "team1": "drobs",
+      "team1Score": 77.16,
+      "team2": "mastab24",
+      "team2Score": 77.34
+    },
+    {
+      "team1": "Langland",
+      "team1Score": 116.14,
+      "team2": "iwmrichfulton",
+      "team2Score": 71.24
+    },
+    {
+      "team1": "Shogunation",
+      "team1Score": 86.88,
+      "team2": "cosmohouck",
+      "team2Score": 104.88
+    },
+    {
+      "team1": "TophTT",
+      "team1Score": 79.72,
+      "team2": "Tishathefish",
+      "team2Score": 97.24
+    }
+  ]
+}
